@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+.app-container {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.currency-selector {
+  margin: 20px 0;
+}
+
+.dashboard {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.crypto-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  flex: 1;
+  min-width: 200px;
+}
+
+.crypto-card h2 {
+  margin-bottom: 10px;
+}
+
+.crypto-card .price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #2c3e50;
+}
